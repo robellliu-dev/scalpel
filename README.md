@@ -398,3 +398,10 @@ Scalpel makes **project intelligence** the first step, not an afterthought.
 <p align="center">
   <sub>Created by <a href="https://github.com/anupmaster"><strong>Anup Karanjkar</strong></a> &middot; <a href="https://anupkaranjkar.com">anupkaranjkar.com</a></sub>
 </p>
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-24
